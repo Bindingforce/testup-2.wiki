@@ -1,0 +1,1 @@
+Applicable for running trial tests on newly created projects making it much more user friendly and highly productive.# 
